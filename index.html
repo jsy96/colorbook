@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎨 涂色本 - Color Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 涂色本</h1>
+            <p>选择一个模板，点击区域填色！</p>
+        </header>
+
+        <div class="main-content">
+            <!-- 模板选择面板 -->
+            <div class="templates-panel">
+                <h3>选择模板</h3>
+                <div class="templates-grid" id="templatesGrid">
+                    <!-- 模板会动态加载 -->
+                </div>
+            </div>
+
+            <!-- 涂色区域 -->
+            <div class="canvas-area">
+                <div class="coloring-canvas" id="coloringCanvas">
+                    <!-- SVG 内容会在这里显示 -->
+                </div>
+            </div>
+
+            <!-- 颜色选择面板 -->
+            <div class="colors-panel">
+                <h3>调色板</h3>
+                <div class="color-picker">
+                    <input type="color" id="customColor" value="#ff6b6b" title="自定义颜色">
+                </div>
+                <div class="preset-colors" id="presetColors">
+                    <!-- 预设颜色 -->
+                </div>
+                <div class="tools">
+                    <button class="tool-btn" id="eraserBtn" title="橡皮擦">🧽 擦除</button>
+                    <button class="tool-btn" id="clearBtn" title="清空全部">🔄 重置</button>
+                    <button class="tool-btn" id="downloadBtn" title="下载图片">💾 保存</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
